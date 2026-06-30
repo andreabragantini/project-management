@@ -2,6 +2,21 @@
 
 A Python project for evaluating project portfolio risk/strategy and visualizing project cash flows.
 
+## Context and Scope
+
+This repository analyzes data from multiple infrastructure megaprojects and evaluates them at two levels:
+
+- Project level: monthly cash-flow behavior for each megaproject.
+- Portfolio level: aggregated cash-flow and cash-balance behavior, plus strategic portfolio positioning.
+
+The current dataset includes these megaproject timelines:
+
+- Dewsbury Power Plant
+- Halic Bridge
+- Muskrat Falls
+
+The workflow focuses on visual analytics rather than forecasting: generating interpretable plots to support consultation, discussion, and portfolio decision review.
+
 ## Project Structure
 
 - [project_management/main.py](project_management/main.py): Main entry point for generating all figures.
@@ -71,6 +86,19 @@ Running the generator creates files under:
 - [cash_flows_Aggregated_Cash_Balance.png](figures/images/cash_flows_Aggregated_Cash_Balance.png): Combined monthly cash-balance trend across selected projects.
 - [cashflows_vs_cashbalance.png](figures/images/cashflows_vs_cashbalance.png): Side-by-side monthly comparison of cash flows (bars) and cash balance (line).
 - [cashflows_vs_cashbalance_year.png](figures/images/cashflows_vs_cashbalance_year.png): Yearly comparison of annual cash flows and annual cash balance.
+
+## Conclusions from the Current Analysis
+
+- Cash-flow profiles are highly volatile at project level, with long negative phases followed by large recovery periods. This indicates high financing pressure during delivery and strong sensitivity to schedule shifts.
+- Portfolio aggregation smooths part of the project-level volatility, but drawdown windows remain visible. This suggests diversification helps, but does not fully remove timing risk.
+- Cash balance trends confirm liquidity can recover significantly after major inflow periods; however, interim troughs emphasize the need for active treasury/financing planning.
+- The portfolio evaluation view (Risk vs Strategic Alignment, sized by Profitability) supports practical trade-off discussions: high-alignment projects are not always low-risk, so prioritization should remain multi-criteria.
+
+## Consultation Notes Document
+
+For consultation and interpretation, see the figure-by-figure notes in:
+
+- [FIGURE_CONSULTATION.md](FIGURE_CONSULTATION.md)
 
 ## Notes for GitHub Portfolio
 
